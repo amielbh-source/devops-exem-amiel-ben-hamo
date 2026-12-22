@@ -4,3 +4,5 @@ q2
 mkdir logs && touch logs.app
 q3
 ls /etc > etc_list.txt
+q4
+> saving output in file >> adding output in file
