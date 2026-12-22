@@ -1,0 +1,21 @@
+q1
+select * from products;
+q2
+select name,price where category = Electronics;
+q3
+select * from products where price >100;
+q4
+select * from product where in_stock = 0;
+q5
+select name from products where id =3;
+q6
+insert into ptoducts (name,category,price,in_stock)
+(lamp,furniture,120,1);
+q7
+update products set price = 500 where name = chair;
+q8
+update products set in_stuck = 1 where name = desk;
+q9
+delete from products where name = pen
+q10
+chair laptop
