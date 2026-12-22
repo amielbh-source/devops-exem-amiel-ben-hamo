@@ -1,0 +1,6 @@
+q1
+pwd & cd ..
+q2
+mkdir logs && touch logs.app
+q3
+ls /etc > etc_list.txt
